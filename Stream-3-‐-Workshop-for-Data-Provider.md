@@ -1,7 +1,7 @@
 # Overview
 Semantic Models and the Asset Administration Shell (AAS)
 1. Get yourself familiar with the APIs for registration and searching for digital twins/AAS
-2. Practical excercise:
+  1.Practical excercise:
 * search for digital twins providing information needed
 * create a digital twin yourself
 
