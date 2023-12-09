@@ -6,7 +6,7 @@ Team B interacts as `provider-dtr-1B` and delivers the following components:
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
 |-----------------------|------------------------------------------------------------|-----------------------------|
-| Provider-dtr-1B       | https://provider-dtr-tier1B.dev.demo.catena-x.net/registry | BPN_PROVIDER_1B             |
+| Provider-dtr-1B       | https://provider-dtr-tier1B/registry | BPN_PROVIDER_1B             |
 
 ## 1. Create Shell for the component steering
 
@@ -46,7 +46,7 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 - includes following submodeldescriptor:
   - Use submodelDescriptors id: `d871ca4d-4374-4b9a-9e19-3bfa4d6540c7`
   - Use the value `urn:bamm:io.catenax.pcf:4.0.1#Pcf` in semanticId
-  - The shell must include a submodelDescriptors. The URL for returning steering pcf data is: https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/d871ca4d-4374-4b9a-9e19-3bfa4d6540c7
+  - The shell must include a submodelDescriptors. The URL for returning steering pcf data is: https://baseurl/submodel/pcf/d871ca4d-4374-4b9a-9e19-3bfa4d6540c7
 
 ## 2. Search via defined specificAssetId the steering shell
 1. Call the lookup shell with the above defined specificAssetId (name=partId, value: steering-id-1)
