@@ -6,7 +6,7 @@ Team B interacts as `provider-dtr-1C` and delivers the following components:
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
 |-----------------------|------------------------------------------------------------|-----------------------------|
-| Provider-dtr-1C       | https://provider-dtr-tier1C.dev.demo.catena-x.net/registry | BPN_PROVIDER_1C             |
+| Provider-dtr-1C       | https://provider-dtr-tier1C/registry | BPN_PROVIDER_1C             |
 
 ## 1. Create Shell for the component seat
 
@@ -46,7 +46,7 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 - includes following submodeldescriptor:
   - Use submodelDescriptors id: `81a1f5cd-25c1-41e1-a680-d10543ab9e2a`
   - Use the value `urn:bamm:io.catenax.pcf:4.0.1#Pcf` in semanticId
-  - The shell must include a submodelDescriptors. The URL for returning seat pcf data is: https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/81a1f5cd-25c1-41e1-a680-d10543ab9e2a
+  - The shell must include a submodelDescriptors. The URL for returning seat pcf data is: https://baseurl/submodel/pcf/81a1f5cd-25c1-41e1-a680-d10543ab9e2a
 
 ## 2. Search via defined specificAssetId the seat shell
 1. Call the lookup shell with the above defined specificAssetId (name=partId, value: seat-id-1)
