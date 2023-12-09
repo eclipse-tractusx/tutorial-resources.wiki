@@ -6,7 +6,7 @@ Team A interacts as `provider-dtr-1A` and delivers the following components:
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
 |-----------------------|------------------------------------------------------------|-----|
-| Provider-dtr-1A       | https://provider-dtr-tier1a.dev.demo.catena-x.net/registry | BPN_PROVIDER_1A          |
+| Provider-dtr-1A       | https://(provider-dtr-tier1a)/registry | BPN_PROVIDER_1A          |
 
 ## 1. Create Shell for the component spotlight
 
@@ -46,7 +46,7 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 - includes following submodeldescriptor:
   - Use submodelDescriptors id: `02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7`
   - Use the value `urn:bamm:io.catenax.pcf:4.0.1#Pcf` in semanticId
-  - The shell must include a submodelDescriptors. The URL for returning spotlight pcf data is: https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7
+  - The shell must include a submodelDescriptors. The URL for returning spotlight pcf data is: https://baseurl/submodel/pcf/02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7
 
 ## 2. Search via defined specificAssetId the spotlight shell
 1. Call the lookup shell with the above defined specificAssetId (name=partId, value: spotlight-id-1)
