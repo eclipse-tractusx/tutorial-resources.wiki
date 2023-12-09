@@ -14,10 +14,10 @@ four environments exists and each environment includes one digital twin registry
 
 | Name of Digital Twin Registry | Instance URL         | Tier     | BPN              | Responsible Component    |
 |-------------------------------|----------------------|----------|------------------|--------------------------|
-| Team OEM (provider-oem-dtr-1) | https://provider-dtr-oem.dev.demo.catena-x.net/registry | Tier OEM | BPN_PROVIDER_OEM | Sled                     |
-| Team A (Provider-dtr-1A)      | https://provider-dtr-tier1a.dev.demo.catena-x.net/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight       |
-| Team B (Provider-dtr-1B)      | https://provider-dtr-tier1b.dev.demo.catena-x.net/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering |
-| Team C (Provider-dtr-1C)      | https://provider-dtr-tier1c.dev.demo.catena-x.net/registry | Tier 1C  | BPN_PROVIDER_1C  | Sled-runners, Seat       |
+| Team OEM (provider-oem-dtr-1) | https://<provider-dtr-oem>/registry | Tier OEM | BPN_PROVIDER_OEM | Sled                     |
+| Team A (Provider-dtr-1A)      | https://<provider-dtr-tier1a>/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight       |
+| Team B (Provider-dtr-1B)      | https://<provider-dtr-tier1b>/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering |
+| Team C (Provider-dtr-1C)      | https://<provider-dtr-tier1c>/registry | Tier 1C  | BPN_PROVIDER_1C  | Sled-runners, Seat       |
 
 ## Live Demo
 Following data is available in the provided digital twin registries: 
@@ -34,11 +34,11 @@ Following mock submodelserver are available:
 
 | Type               | Submodel endpoint | Response |
 |--------------------|-------------------|----------|
-| BOM                | https://dec-reg-submodel.dev.demo.catena-x.net/submodel/bom/d8b50cad-041a-4ec8-bd4b-3d79be00456b                  |          |
-| PCF Chassis        | https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/c38ad782-b56a-4f38-bcf5-8b7cfdaa1475                  |          |
-| PCF Runner         | https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/f5d2aea0-c86e-4d25-8763-824399494cac                  |          |
-| PCF Braking-system | https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/55a9d023-5d2a-471b-95cb-60fbe14c2f55                  |          |
-| PCF Spotlight      | https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7                  |          |
-| PCF Steering       | https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/d871ca4d-4374-4b9a-9e19-3bfa4d6540c7                 |          |
-| PCF Seat           | https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/81a1f5cd-25c1-41e1-a680-d10543ab9e2a                  |          |
+| BOM                | https://<base-url>/submodel/bom/d8b50cad-041a-4ec8-bd4b-3d79be00456b                  |          |
+| PCF Chassis        | https://<base-url>/submodel/pcf/c38ad782-b56a-4f38-bcf5-8b7cfdaa1475                  |          |
+| PCF Runner         | https://<base-url>/submodel/pcf/f5d2aea0-c86e-4d25-8763-824399494cac                  |          |
+| PCF Braking-system | https://<base-url>/submodel/pcf/55a9d023-5d2a-471b-95cb-60fbe14c2f55                  |          |
+| PCF Spotlight      | https://<base-url>/submodel/pcf/02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7                  |          |
+| PCF Steering       | https://<base-url>/submodel/pcf/d871ca4d-4374-4b9a-9e19-3bfa4d6540c7                 |          |
+| PCF Seat           | https://<base-url>/submodel/pcf/81a1f5cd-25c1-41e1-a680-d10543ab9e2a                  |          |
 
