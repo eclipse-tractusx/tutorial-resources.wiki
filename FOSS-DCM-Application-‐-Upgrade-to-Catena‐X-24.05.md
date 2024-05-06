@@ -1,5 +1,3 @@
-# FOSS DCM Application - Upgrade to Catena-X 24.05
-
 ## Table of Contents
 
 - [What is this challenge about?](#what-is-this-challenge-about)
