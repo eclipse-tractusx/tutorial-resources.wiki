@@ -55,7 +55,7 @@ Following mock submodelserver are available:
 |--------------------|-------------------|----------|
 | BOM                | https://(base-url)/submodel/bom/d8b50cad-041a-4ec8-bd4b-3d79be00456b                  |          |
 | PCF Chassis        | https://(base-url)/submodel/pcf/c38ad782-b56a-4f38-bcf5-8b7cfdaa1475                  |          |
-| PCF Runner         | https://(base-url)/submodel/pcf/f5d2aea0-c86e-4d25-8763-824399494cac                  |          |
+| PCF Convertible-Top         | https://(base-url)/submodel/pcf/f5d2aea0-c86e-4d25-8763-824399494cac                  |          |
 | PCF Braking-system | https://(base-url)/submodel/pcf/55a9d023-5d2a-471b-95cb-60fbe14c2f55                  |          |
 | PCF Spotlight      | https://(base-url)/submodel/pcf/02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7                  |          |
 | PCF Steering       | https://(base-url)/submodel/pcf/d871ca4d-4374-4b9a-9e19-3bfa4d6540c7                 |          |
@@ -65,21 +65,29 @@ Following mock submodelserver are available:
 
 ### Task 1: Get familiar with the search DTR-APIs
 
-#### Get sled Shell from provider-oem-dtr-1
+#### Get Convertible Shell from provider-oem-dtr-1
 
-1. Call the `<provider-oem-dtr-1>/api/v3.0/shell-descriptors/<encoded_shellId>` to get the sled-shell.
-    1. Take a look into the submodel descriptors of the returned sled-shell.
+1. Call the `<provider-oem-dtr-1>/api/v3/shell-descriptors/<encoded_shellId>` to get the convertible-shell.
+    1. Take a look into the submodel descriptors of the returned convertible-shell.
 2. Call the href of returned submodel descriptors to get BOM Data
     1. Take a look at the response. The response includes a list of partIds.
 
 #### Get shell for chassis from Provider-dtr-1A
 
 1. Choose the partId of chassis from the previous call.
-2. Call the lookup API with the specificAssetId: `<Provider-dtr-1A>/api/v3.0/lookup/shells?assetIds=[{"name":"partId","value":"chassis-id-1"}]`
+2. Call the lookup API with the specificAssetId (IMPORTANT: You need to encoded the specificAssetId `{"name":"partId","value":"chassis-id-1"}` : `<Provider-dtr-1A>/api/v3/lookup/shells?assetIds=eyJuYW1lIjoicGFydElkIiwidmFsdWUiOiJjaGFzc2lzLWlkLTEifQ`
     1. If successful, the response includes the shellId of the chassis shell.
-3. Call the `<provider-dtr-1A>/api/v3.0/shell-descriptors/<encoded_shellId>` to get the shell for the chassis.
-    1. Take a look into the submodel descriptors of the returned sled-shell.
-4. Call the href of returned submodel descriptors to get PCF Data
+3. Or optional, call the new POST API  `shellsByAssetLink` and add the specificAssetId in the body like: 
+   ```json
+   [
+    {
+      "name": "partId",
+      "value": "chassis-id-1"
+    }
+   ]
+4. Call the `<provider-dtr-1A>/api/v3/shell-descriptors/<encoded_shellId>` to get the shell for the chassis.
+    1. Take a look into the submodel descriptors of the returned shell.
+5. Call the href of returned submodel descriptors to get PCF Data
     1. Take a look at the response. The response includes the PCF data for the chassis.
 
 ### Task 2: Get familiar with the create DTR-APIs
@@ -99,42 +107,20 @@ Team A interacts as `provider-dtr-1A` and delivers the following components:
 
 Based on AAS 3, create a new shell in the digital twin registry for the component spotlight, including the following data. Use the provided Postman collection [here](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs/development/postman).
 
-- Use the above BPN in the API header (Edc-Bpn) to act as the owner of the digital twin registry. This header needs to be sent on every API call to the digital twin registry.
+- Use the above BPN in the API header (Edc-Bpn) to act as the owner of the digital win registry. This header needs to be sent on every API call to the digital twin registry.
 - Use shellId: `d86a3a11-3c3b-4995-88c1-aed697637681`
 - To make the shell searchable for other participants, add at least the following `specificAssetId` in the `specificAssetIds` list:
 
 ```json
 {
   "name": "partId",
-  "value": "spotlight-id-1",
-  "externalSubjectId": {
-    "type": "ExternalReference",
-    "keys": [
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_OEM"
-      },
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_1A"
-      },
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_1B"
-      },
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_1C"
-      }
-    ]
-  }
+  "value": "spotlight-id-1"
 }
 ```
-
 - includes following submodeldescriptor:
   - Use submodelDescriptors id: `02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7`
   - Use the value `urn:bamm:io.catenax.pcf:4.0.1#Pcf` in semanticId
-  - The shell must include a submodelDescriptors. The URL for returning spotlight pcf data is: https://baseurl/submodel/pcf/02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7
+  - The shell must include a submodelDescriptor. The URL for returning spotlight pcf data is: https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7
 
 ##### Search via defined specificAssetId the spotlight shell
 
@@ -143,7 +129,7 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 2. Call the shell-descriptors with the encoded shellId
    1. If successful, the response includes the created shell with submodelDescriptor from previous step
    2. Call the submodelserver (href)
-      1. If succesful, the response includes the pcf data for spotlight.
+      1. If successful, the response includes the pcf data for spotlight.
 
 #### Team B
 
@@ -167,35 +153,13 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 ```json
 {
   "name": "partId",
-  "value": "steering-id-1",
-  "externalSubjectId": {
-    "type": "ExternalReference",
-    "keys": [
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_OEM"
-      },
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_1A"
-      },
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_1B"
-      },
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_1C"
-      }
-    ]
-  }
+  "value": "steering-id-1"
 }
 ```
-
 - includes following submodeldescriptor:
   - Use submodelDescriptors id: `d871ca4d-4374-4b9a-9e19-3bfa4d6540c7`
   - Use the value `urn:bamm:io.catenax.pcf:4.0.1#Pcf` in semanticId
-  - The shell must include a submodelDescriptors. The URL for returning steering pcf data is: https://baseurl/submodel/pcf/d871ca4d-4374-4b9a-9e19-3bfa4d6540c7
+  - The shell must include a submodelDescriptors. The URL for returning steering pcf data is: https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/d871ca4d-4374-4b9a-9e19-3bfa4d6540c7
 
 ##### Search via defined specificAssetId the steering shell
 
@@ -228,35 +192,13 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 ```json
 {
   "name": "partId",
-  "value": "seat-id-1",
-  "externalSubjectId": {
-    "type": "ExternalReference",
-    "keys": [
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_OEM"
-      },
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_1A"
-      },
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_1B"
-      },
-      {
-        "type": "Property",
-        "value": "BPN_PROVIDER_1C"
-      }
-    ]
-  }
+  "value": "seat-id-1"
 }
 ```
-
 - includes following submodeldescriptor:
   - Use submodelDescriptors id: `81a1f5cd-25c1-41e1-a680-d10543ab9e2a`
   - Use the value `urn:bamm:io.catenax.pcf:4.0.1#Pcf` in semanticId
-  - The shell must include a submodelDescriptors. The URL for returning seat pcf data is: https://baseurl/submodel/pcf/81a1f5cd-25c1-41e1-a680-d10543ab9e2a
+  - The shell must include a submodelDescriptors. The URL for returning seat pcf data is: https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/81a1f5cd-25c1-41e1-a680-d10543ab9e2a
 
 ##### Search via defined specificAssetId the seat shell
 
