@@ -10,7 +10,8 @@
 ## Topics
 
 1. Get yourself familiar with the APIs for registration and searching for digital twins/AAS
-2. Practical excercise:
+2. Get yourself familiar with the APIs for the Access Management
+3. Practical excercise:
     1. search for digital twins providing information needed
     2. create a digital twin yourself
 
