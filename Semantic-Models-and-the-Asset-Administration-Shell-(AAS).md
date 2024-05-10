@@ -24,7 +24,6 @@ Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital
 
 ## UseCase Creating shells (digital twins) for convertible car components
 The scope of this workshop is to build digital twins that represent a convertible car (model-b311-convertible) and retrieve PCF (Product Carbon Footprint) Data from each individual component.
-![convertibleCar](https://github.com/eclipse-tractusx/tutorial-resources/assets/115143031/69e608a8-b9ea-4c51-b0e6-62e754d7427c)
 
 ## Technical requirements
 
