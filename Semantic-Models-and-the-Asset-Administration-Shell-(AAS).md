@@ -174,7 +174,7 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 
 Team C interacts as `provider-dtr-1C` and delivers the following components:
 
-- Sled-Runner (Shell already exists)
+- Convertible-Top (Shell already exists)
 - Seat (Shell needs to be created)
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
