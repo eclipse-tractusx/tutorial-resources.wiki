@@ -14,6 +14,7 @@
 3. Practical excercise:
     1. search for digital twins providing information needed
     2. create a digital twin yourself
+    3. grant permissions for access to the digital twins
 
 ## Required for participant
 
