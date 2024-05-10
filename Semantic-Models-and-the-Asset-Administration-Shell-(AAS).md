@@ -20,9 +20,9 @@ For the workshop you need your own device with Postman installed.
 
 Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs/development/postman) to install postman and import the postman-collection for DTR.
 
-## UseCase Creating shells (digital twins) for sled components
+## UseCase Creating shells (digital twins) for convertible car components
 
-The scope of this workshop is to build digital twins that represent a sled and retrieve PCF (Product Carbon Footprint) Data from each individual component.
+The scope of this workshop is to build digital twins that represent a convertible car (model-b311-convertible) and retrieve PCF (Product Carbon Footprint) Data from each individual component.
 
 ## Technical requirements
 
@@ -30,12 +30,12 @@ four environments exists and each environment includes one digital twin registry
 
 ### Digital Twin Registry Information
 
-| Name of Digital Twin Registry | Instance URL         | Tier     | BPN              | Responsible Component    |
-|-------------------------------|----------------------|----------|------------------|--------------------------|
-| Team OEM (provider-oem-dtr-1) | https://(provider-dtr-oem)/registry | Tier OEM | BPN_PROVIDER_OEM | Sled                     |
-| Team A (Provider-dtr-1A)      | https://(provider-dtr-tier1a)/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight       |
-| Team B (Provider-dtr-1B)      | https://(provider-dtr-tier1b)/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering |
-| Team C (Provider-dtr-1C)      | https://(provider-dtr-tier1c)/registry | Tier 1C  | BPN_PROVIDER_1C  | Sled-runners, Seat       |
+| Name of Digital Twin Registry | Instance URL         | Tier     | BPN              | Responsible Component                |
+|-------------------------------|----------------------|----------|------------------|--------------------------------------|
+| Team OEM (provider-oem-dtr-1) | https://provider-dtr-oem.dev.demo.catena-x.net/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b311-convertible) |
+| Team A (Provider-dtr-1A)      | https://provider-dtr-tier1a.dev.demo.catena-x.net/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight                   |
+| Team B (Provider-dtr-1B)      | https://provider-dtr-tier1b.dev.demo.catena-x.net/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
+| Team C (Provider-dtr-1C)      | https://provider-dtr-tier1c.dev.demo.catena-x.net/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
 
 ## Live Demo
 
