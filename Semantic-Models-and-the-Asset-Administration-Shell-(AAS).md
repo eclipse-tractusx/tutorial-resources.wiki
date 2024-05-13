@@ -93,8 +93,7 @@ We assume that the consumer has only the following information:
 3. Call the `<provider-oem-dtr-1>/api/v3/shell-descriptors/<encoded_shellId>` to get the convertible-shell.
    1. Take a look into the submodel descriptors of the returned convertible-shell.
 4. Call the href of returned submodel descriptors to get BOM Data
-   2. Take a look at the response. The response includes a list of partIds.
-
+   1. Take a look at the response. The response includes a list of partIds.
 
 ##### Get shell for chassis from Provider-dtr-1A
 
