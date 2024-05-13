@@ -69,10 +69,10 @@ Following mock submodelserver are available:
 #### 1. Interact as OEM Provider 
 
 ##### Create convertible Shell in Provider DTR provider-oem-dtr-1
-1. Call the POST API `<provider-oem-dtr-1>/api/v3/shell-descriptors` with the json from`1_model-b311-convertible-oem.json` to create the shell.
+1. Call the POST API `<provider-oem-dtr-1>/api/v3/shell-descriptors` with the json from`Provider-OEM/shells/1_model-b311-convertible-oem.json` to create the shell.
 
 2. Create access rules for participants with BPNs (BPN_PROVIDER_1A, BPN_PROVIDER_1B, BPN_PROVIDER_1C)
-   1. Use the POST API `<provider-oem-dtr-1>/api/v3/access-controls/rules` with the jsons from folder `oem-registry`
+   1. Use the POST API `<provider-oem-dtr-1>/api/v3/access-controls/rules` with the jsons from folder `Provider-OEM/access-rules`
 
 #### 2. Interact as Consumer (BPN_PROVIDER_1B)
 We assume that the consumer has only the following information: 
