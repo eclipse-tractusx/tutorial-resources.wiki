@@ -33,7 +33,7 @@ four environments exists and each environment includes one digital twin registry
 
 | Name of Digital Twin Registry | Instance URL         | Tier     | BPN              | Responsible Component                |
 |-------------------------------|----------------------|----------|------------------|--------------------------------------|
-| Team OEM (provider-oem-dtr-1) | https://provider-dtr-oem/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b311-convertible) |
+| Team OEM (provider-oem-dtr-1) | https://provider-dtr-oem/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b811-convertible) |
 | Team A (Provider-dtr-1A)      | https://provider-dtr-tier1a/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight                   |
 | Team B (Provider-dtr-1B)      | https://provider-dtr-tier1b/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
 | Team C (Provider-dtr-1C)      | https://provider-dtr-tier1c/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
