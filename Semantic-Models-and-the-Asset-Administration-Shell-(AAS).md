@@ -231,3 +231,7 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
    1. If successful, the response includes the created shell with submodelDescriptor from previous step
    2. Call the submodelserver (href)
       1. If successful, the response includes the pcf data for seat.
+
+## Attachements:
+
+[shells.zip](https://github.com/eclipse-tractusx/tutorial-resources/files/15293338/shells.zip)
