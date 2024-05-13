@@ -66,14 +66,37 @@ Following mock submodelserver are available:
 
 ### Task 1: Get familiar with the search DTR-APIs
 
-#### Get Convertible Shell from provider-oem-dtr-1
+#### 1. Interact as OEM Provider 
 
-1. Call the `<provider-oem-dtr-1>/api/v3/shell-descriptors/<encoded_shellId>` to get the convertible-shell.
-    1. Take a look into the submodel descriptors of the returned convertible-shell.
-2. Call the href of returned submodel descriptors to get BOM Data
-    1. Take a look at the response. The response includes a list of partIds.
+##### Create convertible Shell in Provider DTR provider-oem-dtr-1
+1. Call the POST API `<provider-oem-dtr-1>/api/v3/shell-descriptors` with the json from`1_model-b311-convertible-oem.json` to create the shell.
 
-#### Get shell for chassis from Provider-dtr-1A
+2. Create access rules for participants with BPNs (BPN_PROVIDER_1A, BPN_PROVIDER_1B, BPN_PROVIDER_1C)
+   1. Use the POST API `<provider-oem-dtr-1>/api/v3/access-controls/rules` with the jsons from folder `oem-registry`
+
+#### 2. Interact as Consumer (BPN_PROVIDER_1B)
+We assume that the consumer has only the following information: 
+* BPN of Provider-oem-dtr (BPN_PROVIDER_OEM)
+* SpecificAssetId: oem=oem-000-001
+
+##### Get Convertible Shell from provider-oem-dtr-1 
+1. Call the lookup API with the specificAssetId (IMPORTANT: You need to encode the specificAssetId `{"name":"oem","value":"oem-000-001"}` : `<Provider-oem-dtr>/api/v3/lookup/shells?assetIds=eyJuYW1lIjoib2VtIiwidmFsdWUiOiJvZW0tMDAwLTAwMSJ9`
+   1. If successful, the response includes the shellId of the oem shell.
+2. Or optional, call the new POST API  `shellsByAssetLink` and add the specificAssetId in the body like:
+   ```json
+   [
+    {
+      "name": "oem",
+      "value": "oem-000-001"
+    }
+   ]
+3. Call the `<provider-oem-dtr-1>/api/v3/shell-descriptors/<encoded_shellId>` to get the convertible-shell.
+   1. Take a look into the submodel descriptors of the returned convertible-shell.
+4. Call the href of returned submodel descriptors to get BOM Data
+   2. Take a look at the response. The response includes a list of partIds.
+
+
+##### Get shell for chassis from Provider-dtr-1A
 
 1. Choose the partId of chassis from the previous call.
 2. Call the lookup API with the specificAssetId (IMPORTANT: You need to encoded the specificAssetId `{"name":"partId","value":"chassis-id-1"}` : `<Provider-dtr-1A>/api/v3/lookup/shells?assetIds=eyJuYW1lIjoicGFydElkIiwidmFsdWUiOiJjaGFzc2lzLWlkLTEifQ`
