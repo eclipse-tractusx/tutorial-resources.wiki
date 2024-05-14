@@ -23,7 +23,9 @@ For the workshop you need your own device with Postman installed.
 Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs/development/postman) to install postman and import the postman-collection for DTR.
 
 ## Useful links
-[Digital Twin Registry repository](https://github.com/eclipse-tractusx/sldt-digital-twin-registry)
+[digital-twin-registry github repository](https://github.com/eclipse-tractusx/sldt-digital-twin-registry)
+[digital-twin-registry documentation](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs)
+[New Access rule management documentation](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs#granular-access-control-implementation)
 
 ## UseCase Creating shells (digital twins) for convertible car components
 The scope of this workshop is to build digital twins that represent a convertible car (model-b311-convertible) and retrieve PCF (Product Carbon Footprint) Data from each individual component.
