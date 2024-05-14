@@ -27,7 +27,7 @@ Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital
 [digital-twin-registry github repository](https://github.com/eclipse-tractusx/sldt-digital-twin-registry)<br>
 [digital-twin-registry documentation](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs)<br>
 [New Access management documentation](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs#granular-access-control-implementation)<br>
-<[AAS 3 openAPI](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/blob/main/backend/src/main/resources/static/aas-registry-openapi.yaml)<br>
+[AAS 3 openAPI](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/blob/main/backend/src/main/resources/static/aas-registry-openapi.yaml)<br>
 [Access Management openAPI](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/access-control-service-sql-impl/src/main/resources/static)<br>
 [Access management tickets](https://github.com/eclipse-tractusx/sig-release/issues/417)<br>
 [Semantic models github repository](https://github.com/eclipse-tractusx/sldt-semantic-models)
