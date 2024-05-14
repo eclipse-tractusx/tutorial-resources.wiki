@@ -2,6 +2,7 @@
 
 - [Topics](#topics)
 - [Required for participant](#required-for-participant)
+- [Useful links](#useful-links)
 - [UseCase Creating shells (digital twins) for convertible car components](#usecase-creating-shells-digital-twins-for-convertible-car-components)
 - [Technical requirements](#technical-requirements)
 - [Live Demo](#live-demo)
