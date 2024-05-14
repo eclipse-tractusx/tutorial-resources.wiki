@@ -28,6 +28,7 @@ Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital
 [digital-twin-registry documentation](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs)<br>
 [New Access management documentation](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs#granular-access-control-implementation)<br>
 [Access management tickets](https://github.com/eclipse-tractusx/sig-release/issues/417)
+[Semantic models github repository](https://github.com/eclipse-tractusx/sldt-semantic-models)
 
 ## UseCase Creating shells (digital twins) for convertible car components
 The scope of this workshop is to build digital twins that represent a convertible car (model-b311-convertible) and retrieve PCF (Product Carbon Footprint) Data from each individual component.
