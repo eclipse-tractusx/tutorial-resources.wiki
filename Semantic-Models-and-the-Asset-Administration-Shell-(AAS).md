@@ -43,11 +43,9 @@ Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital
 The scope of this workshop is to build digital twins that represent a convertible car (model-b311-convertible) and retrieve PCF (Product Carbon Footprint) Data from each individual component.
 
 ## Technical requirements
+Four environments exists and each environment includes one digital twin registry.
 
 ![overview_usecases](https://github.com/eclipse-tractusx/tutorial-resources/assets/115143031/557cfaf5-89d8-4104-bea7-ffaea2911327)
-
-four environments exists and each environment includes one digital twin registry.
-
 
 ### Digital Twin Registry Information
 
