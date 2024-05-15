@@ -44,9 +44,10 @@ The scope of this workshop is to build digital twins that represent a convertibl
 
 ## Technical requirements
 
+![overview_usecases](https://github.com/eclipse-tractusx/tutorial-resources/assets/115143031/557cfaf5-89d8-4104-bea7-ffaea2911327)
+
 four environments exists and each environment includes one digital twin registry.
 
-![overview_usecases](https://github.com/eclipse-tractusx/tutorial-resources/assets/115143031/83e2ab12-29f8-45ca-8d24-25bb311aa50f)
 
 ### Digital Twin Registry Information
 
