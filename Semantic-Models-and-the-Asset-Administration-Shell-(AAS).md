@@ -26,7 +26,7 @@ Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital
 
 ### Insomnia
 1. Download and install insomnia [Insomnia Download](https://insomnia.rest/download)
-2. Open the application in scratch Pad Mod (To mode not required to create a user)
+2. Open the application in scratch Pad Mode (this mode not required to create a user)
 3. Download the insomnia collection here and import it. 
 
 ## Useful links
