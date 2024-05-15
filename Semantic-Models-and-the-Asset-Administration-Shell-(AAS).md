@@ -59,7 +59,10 @@ four environments exists and each environment includes one digital twin registry
 
 ## Live Demo
 
-Following data is available in the provided digital twin registries: 
+Following data is available in the provided digital twin registries:
+ 
+![Task_1_Overview](https://github.com/eclipse-tractusx/tutorial-resources/assets/115143031/e2e8568d-10c0-4cdd-b99c-b6e139488936)
+
 
 | Digital Twin Registry         | Available Shell                                                                                                                                            | Available Submodel Descriptors                                                                                          |
 |-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
