@@ -1,0 +1,3 @@
+- [Tractus-X Page (specific for Community Days)](https://tractus-x-community-days.github.io/eclipse-tractusx.github.io)
+- [Presentation](https://tractus-x-community-days.github.io/eclipse-tractusx.github.io/community-days/ws1.pdf)
+- [tractus-x-umbrella](https://github.com/eclipse-tractusx/tractus-x-umbrella/blob/main/charts/umbrella/README.md)
