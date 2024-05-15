@@ -46,6 +46,8 @@ The scope of this workshop is to build digital twins that represent a convertibl
 
 four environments exists and each environment includes one digital twin registry.
 
+![overview_usecases](https://github.com/eclipse-tractusx/tutorial-resources/assets/115143031/83e2ab12-29f8-45ca-8d24-25bb311aa50f)
+
 ### Digital Twin Registry Information
 
 | Name of Digital Twin Registry | Instance URL         | Tier     | BPN              | Responsible Component                |
