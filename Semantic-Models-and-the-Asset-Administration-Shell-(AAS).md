@@ -19,9 +19,15 @@
 
 ## Required for participant
 
-For the workshop you need your own device with Postman installed.
+For the workshop you need your own device with Postman or insomnia installed.
 
+### Postman
 Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital-twin-registry/tree/main/docs/development/postman) to install postman and import the postman-collection for DTR.
+
+### Insomnia
+1. Download and install insomnia [Insomnia Download](https://insomnia.rest/download)
+2. Open the application in scratch Pad Mod (To mode not required to create a user)
+3. Download the insomnia collection here and import it. 
 
 ## Useful links
 [digital-twin-registry github repository](https://github.com/eclipse-tractusx/sldt-digital-twin-registry)<br>
