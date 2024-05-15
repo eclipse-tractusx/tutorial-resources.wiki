@@ -54,7 +54,7 @@ pgadmin4:
   enabled: true
 ```
 
->[!NOTE]
+>[!DANGER]
 > Some other components like databases, vaults are already included in the enabled components
 > Youb could also use other `value.yaml` from the repository.
 
