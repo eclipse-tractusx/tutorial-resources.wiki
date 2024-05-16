@@ -1,5 +1,12 @@
 ## General hints for the challenges
 
+>[!NOTE]
+> For local deployment (on your host machine, the following tools are needed
+>    - jq
+>    - helm
+>    - kubectl
+>    - minikube
+
 If you are using the user accounts on the VMs (provided by ARENA2036),please be aware of that you are working in a multi-user environment.
 
 Your minikube cluster will not be the only one, running on your VM, therefore:
@@ -60,7 +67,7 @@ pgadmin4:
 
 ### Challenge 1 "Your own Dataspace"
 
-Try to setup your own local dataspace and learn how the communication/transfer between two EDCs works. The Challenge is along the provided “[E2E adopter journey tutorial]([Tractus-X Page (specific for Community Days)](https://tractus-x-community-days.github.io/eclipse-tractusx.github.io)) and its deployment with [Umbrella Helm Charts](https://github.com/eclipse-tractusx/tractus-x-umbrella/blob/main/charts/umbrella/README.md)”
+Try to setup your own local dataspace and learn how the communication/transfer between two EDCs works. The Challenge is along the provided “[E2E adopter journey tutorial - specific URL for community days](https://tractus-x-community-days.github.io/eclipse-tractusx.github.io) and its deployment with [Umbrella Helm Charts](https://github.com/eclipse-tractusx/tractus-x-umbrella/blob/main/charts/umbrella/README.md)”
 
 #### Goals
 
