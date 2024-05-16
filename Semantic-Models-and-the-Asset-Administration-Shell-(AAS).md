@@ -27,8 +27,8 @@ Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital
 ### Insomnia
 1. Download and install insomnia [Insomnia Download](https://insomnia.rest/download)
 2. Open the application in scratch Pad Mode (this mode not required to create a user)
-3. Download the [insomnia_collection.json](https://github.com/eclipse-tractusx/tutorial-resources/files/15322230/insomnia_collection.json)
- import it. 
+
+3. Download the [insomnia_collection_v1.json](https://github.com/eclipse-tractusx/tutorial-resources/files/15332205/insomnia_collection_v1.json) import it. 
 
 ## Useful links
 [digital-twin-registry github repository](https://github.com/eclipse-tractusx/sldt-digital-twin-registry)<br>
