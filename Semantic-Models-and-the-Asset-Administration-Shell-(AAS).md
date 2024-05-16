@@ -51,10 +51,10 @@ Four environments exists and each environment includes one digital twin registry
 
 | Name of Digital Twin Registry | Instance URL         | Tier     | BPN              | Responsible Component                |
 |-------------------------------|----------------------|----------|------------------|--------------------------------------|
-| Team OEM (provider-oem-dtr-1) | https://provider-dtr-oem/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b811-convertible) |
-| Team A (Provider-dtr-1A)      | https://provider-dtr-tier1a/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight                   |
-| Team B (Provider-dtr-1B)      | https://provider-dtr-tier1b/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
-| Team C (Provider-dtr-1C)      | https://provider-dtr-tier1c/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
+| Team OEM (provider-oem-dtr-1) | https://provider-dtr-oem.dev.demo.catena-x.net/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b811-convertible) |
+| Team A (Provider-dtr-1A)      | https://provider-dtr-tier1a.dev.demo.catena-x.net/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight                   |
+| Team B (Provider-dtr-1B)      | https://provider-dtr-tier1b.dev.demo.catena-x.net/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
+| Team C (Provider-dtr-1C)      | https://provider-dtr-tier1c.dev.demo.catena-x.net/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
 
 ## Live Demo
 
@@ -145,7 +145,7 @@ Team A interacts as `provider-dtr-1A` and delivers the following components:
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
 |-----------------------|------------------------------------------------------------|-----|
-| Provider-dtr-1A       | https://(provider-dtr-tier1a)/registry | BPN_PROVIDER_1A          |
+| Provider-dtr-1A       | https://provider-dtr-tier1a.dev.demo.catena-x.net/registry | BPN_PROVIDER_1A          |
 
 ##### Create Shell for the component spotlight
 
@@ -184,7 +184,7 @@ Team B interacts as `provider-dtr-1B` and delivers the following components:
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
 |-----------------------|------------------------------------------------------------|-----------------------------|
-| Provider-dtr-1B       | https://provider-dtr-tier1B/registry | BPN_PROVIDER_1B             |
+| Provider-dtr-1B       | https://provider-dtr-tier1B.dev.demo.catena-x.net/registry | BPN_PROVIDER_1B             |
 
 ##### Create Shell for the component steering
 
@@ -223,7 +223,7 @@ Team C interacts as `provider-dtr-1C` and delivers the following components:
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
 |-----------------------|------------------------------------------------------------|-----------------------------|
-| Provider-dtr-1C       | https://provider-dtr-tier1C/registry | BPN_PROVIDER_1C             |
+| Provider-dtr-1C       | https://provider-dtr-tier1C.dev.demo.catena-x.net/registry | BPN_PROVIDER_1C             |
 
 ##### Create Shell for the component seat
 
