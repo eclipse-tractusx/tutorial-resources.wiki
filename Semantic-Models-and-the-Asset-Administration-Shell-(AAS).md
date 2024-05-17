@@ -28,7 +28,15 @@ Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital
 1. Download and install insomnia [Insomnia Download](https://insomnia.rest/download)
 2. Open the application in scratch Pad Mode (this mode not required to create a user)
 
-3. Download the [insomnia_collection_v1.json](https://github.com/eclipse-tractusx/tutorial-resources/files/15332205/insomnia_collection_v1.json) import it. 
+3. Download the [insomnia_collection_v1.json](https://github.com/eclipse-tractusx/tutorial-resources/files/15332205/insomnia_collection_v1.json) import it.
+
+| Name of Digital Twin Registry | Instance URL         | Tier     | BPN              | Responsible Component                |
+|-------------------------------|----------------------|----------|------------------|--------------------------------------|
+| Team OEM (provider-oem-dtr-1) | https://provider-dtr-oem.dev.demo.catena-x.net/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b811-convertible) |
+| Team A (Provider-dtr-1A)      | https://provider-dtr-tier1a.dev.demo.catena-x.net/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight                   |
+| Team B (Provider-dtr-1B)      | https://provider-dtr-tier1b.dev.demo.catena-x.net/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
+| Team C (Provider-dtr-1C)      | https://provider-dtr-tier1c.dev.demo.catena-x.net/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
+
 
 ## Useful links
 [digital-twin-registry github repository](https://github.com/eclipse-tractusx/sldt-digital-twin-registry)<br>
