@@ -1,5 +1,11 @@
 ## General hints for the challenges
 
+> [!IMPORTANT]  
+> - for helm change the namespace to umbrella-<user> e.g. umbrella-tx03
+> - you need to change domain names from tx.test to <user>.test e.g. tx03.test in the value files 
+
+</span></span>
+
 >[!NOTE]
 > For local deployment (on your host machine, the following tools are needed
 >    - jq
