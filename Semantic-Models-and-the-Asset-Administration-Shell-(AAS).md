@@ -64,6 +64,9 @@ Four environments exists and each environment includes one digital twin registry
 | Team B (Provider-dtr-1B)      | https://provider-dtr-tier1b.dev.demo.catena-x.net/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
 | Team C (Provider-dtr-1C)      | https://provider-dtr-tier1c.dev.demo.catena-x.net/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
 
+## Attachements:
+[examples.zip](https://github.com/eclipse-tractusx/tutorial-resources/files/15336019/examples.zip)
+
 ## Live Demo
 
 Following data is available in the provided digital twin registries:
@@ -260,6 +263,3 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
    1. If successful, the response includes the created shell with submodelDescriptor from previous step
    2. Call the submodelserver (href)
       1. If successful, the response includes the pcf data for seat.
-
-## Attachements:
-[examples.zip](https://github.com/eclipse-tractusx/tutorial-resources/files/15336019/examples.zip)
