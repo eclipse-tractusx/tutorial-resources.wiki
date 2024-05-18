@@ -32,10 +32,10 @@ Follow the [installation guide](https://github.com/eclipse-tractusx/sldt-digital
 
 | Name of Digital Twin Registry | Instance URL         | Tier     | BPN              | Responsible Component                |
 |-------------------------------|----------------------|----------|------------------|--------------------------------------|
-| Team OEM (provider-oem-dtr-1) | https://provider-dtr-oem.dev.demo.catena-x.net/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b811-convertible) |
-| Team A (Provider-dtr-1A)      | https://provider-dtr-tier1a.dev.demo.catena-x.net/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight                   |
-| Team B (Provider-dtr-1B)      | https://provider-dtr-tier1b.dev.demo.catena-x.net/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
-| Team C (Provider-dtr-1C)      | https://provider-dtr-tier1c.dev.demo.catena-x.net/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
+| Team OEM (provider-oem-dtr-1) | <provdider-oem>/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b811-convertible) |
+| Team A (Provider-dtr-1A)      | <provdider-1a>/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight                   |
+| Team B (Provider-dtr-1B)      | <provdider-1b>/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
+| Team C (Provider-dtr-1C)      | <provdider-1c>/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
 
 
 ## Useful links
@@ -59,10 +59,11 @@ Four environments exists and each environment includes one digital twin registry
 
 | Name of Digital Twin Registry | Instance URL         | Tier     | BPN              | Responsible Component                |
 |-------------------------------|----------------------|----------|------------------|--------------------------------------|
-| Team OEM (provider-oem-dtr-1) | https://provider-dtr-oem.dev.demo.catena-x.net/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b811-convertible) |
-| Team A (Provider-dtr-1A)      | https://provider-dtr-tier1a.dev.demo.catena-x.net/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight                   |
-| Team B (Provider-dtr-1B)      | https://provider-dtr-tier1b.dev.demo.catena-x.net/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
-| Team C (Provider-dtr-1C)      | https://provider-dtr-tier1c.dev.demo.catena-x.net/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
+| Team OEM (provider-oem-dtr-1) | <provdider-oem>/registry | Tier OEM | BPN_PROVIDER_OEM | Convertible (model-b811-convertible) |
+| Team A (Provider-dtr-1A)      | <provdider-1a>/registry | Tier 1A  | BPN_PROVIDER_1A  | Chassis, Spotlight                   |
+| Team B (Provider-dtr-1B)      | <provdider-1b>/registry | Tier 1B  | BPN_PROVIDER_1B  | Braking-system, Steering             |
+| Team C (Provider-dtr-1C)      | <provdider-1c>/registry | Tier 1C  | BPN_PROVIDER_1C  | Convertible-top, Seat                |
+
 
 ## Attachements:
 [examples.zip](https://github.com/eclipse-tractusx/tutorial-resources/files/15336019/examples.zip)
@@ -156,7 +157,7 @@ Team A interacts as `provider-dtr-1A` and delivers the following components:
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
 |-----------------------|------------------------------------------------------------|-----|
-| Provider-dtr-1A       | https://provider-dtr-tier1a.dev.demo.catena-x.net/registry | BPN_PROVIDER_1A          |
+| Provider-dtr-1A       | <provider-1a>/registry | BPN_PROVIDER_1A          |
 
 ##### Create Shell for the component spotlight
 
@@ -175,7 +176,7 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 - includes following submodeldescriptor:
   - Use submodelDescriptors id: `02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7`
   - Use the value `urn:bamm:io.catenax.pcf:4.0.1#Pcf` in semanticId
-  - The shell must include a submodelDescriptor. The URL for returning spotlight pcf data is: https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7
+  - The shell must include a submodelDescriptor. The URL for returning spotlight pcf data is: <submodel-url>/submodel/pcf/02b8ea4d-7d21-4e15-9e4b-73cbd4a8eaf7
 
 ##### Search via defined specificAssetId the spotlight shell
 
@@ -195,7 +196,7 @@ Team B interacts as `provider-dtr-1B` and delivers the following components:
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
 |-----------------------|------------------------------------------------------------|-----------------------------|
-| Provider-dtr-1B       | https://provider-dtr-tier1B.dev.demo.catena-x.net/registry | BPN_PROVIDER_1B             |
+| Provider-dtr-1B       | https://<provider-1b>/registry | BPN_PROVIDER_1B             |
 
 ##### Create Shell for the component steering
 
@@ -214,7 +215,7 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 - includes following submodeldescriptor:
   - Use submodelDescriptors id: `d871ca4d-4374-4b9a-9e19-3bfa4d6540c7`
   - Use the value `urn:bamm:io.catenax.pcf:4.0.1#Pcf` in semanticId
-  - The shell must include a submodelDescriptors. The URL for returning steering pcf data is: https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/d871ca4d-4374-4b9a-9e19-3bfa4d6540c7
+  - The shell must include a submodelDescriptors. The URL for returning steering pcf data is: <submodel-url>/submodel/pcf/d871ca4d-4374-4b9a-9e19-3bfa4d6540c7
 
 ##### Search via defined specificAssetId the steering shell
 
@@ -234,7 +235,7 @@ Team C interacts as `provider-dtr-1C` and delivers the following components:
 
 | Digital Twin Registry | URL                                                        | BPN (add as Edc-Bpn Header) |
 |-----------------------|------------------------------------------------------------|-----------------------------|
-| Provider-dtr-1C       | https://provider-dtr-tier1C.dev.demo.catena-x.net/registry | BPN_PROVIDER_1C             |
+| Provider-dtr-1C       | <provider-1c>/registry | BPN_PROVIDER_1C             |
 
 ##### Create Shell for the component seat
 
@@ -253,7 +254,7 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
 - includes following submodeldescriptor:
   - Use submodelDescriptors id: `81a1f5cd-25c1-41e1-a680-d10543ab9e2a`
   - Use the value `urn:bamm:io.catenax.pcf:4.0.1#Pcf` in semanticId
-  - The shell must include a submodelDescriptors. The URL for returning seat pcf data is: https://dec-reg-submodel.dev.demo.catena-x.net/submodel/pcf/81a1f5cd-25c1-41e1-a680-d10543ab9e2a
+  - The shell must include a submodelDescriptors. The URL for returning seat pcf data is:<submodel-url>/submodel/pcf/81a1f5cd-25c1-41e1-a680-d10543ab9e2a
 
 ##### Search via defined specificAssetId the seat shell
 
@@ -263,6 +264,3 @@ Based on AAS 3, create a new shell in the digital twin registry for the componen
    1. If successful, the response includes the created shell with submodelDescriptor from previous step
    2. Call the submodelserver (href)
       1. If successful, the response includes the pcf data for seat.
-
-## Attachements:
-[examples.zip](https://github.com/eclipse-tractusx/tutorial-resources/files/15336019/examples.zip)
