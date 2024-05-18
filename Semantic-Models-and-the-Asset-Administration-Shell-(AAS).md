@@ -66,7 +66,6 @@ Four environments exists and each environment includes one digital twin registry
 
 
 ## Attachements:
-[examples.zip](https://github.com/eclipse-tractusx/tutorial-resources/files/15336019/examples.zip)
 
 ## Live Demo
 
