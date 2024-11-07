@@ -1,4 +1,4 @@
-WIP WIP WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP 
+# WIP WIP WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP 
 
 ## Table of Contents
 
@@ -25,3 +25,8 @@ Enrich the visualization with detailed Industry Core aspects (such as [JIS (Just
 
 This challenge offers an opportunity to work and understand core concepts with C-X standards and data visualization in asset tracking.
 This challenge aims to demonstrate the ease and potential of generating business value and benefits through contributions to an open-source application, highlighting both the simplicity and satisfaction that can be achieved in this collaborative process.
+
+
+## Surrounding Conditions 
+- [IRS Repository](https://github.com/eclipse-tractusx/item-relationship-service)
+- [ARC42 architectural documentation](https://eclipse-tractusx.github.io/item-relationship-service/docs/#_architecture_documentation_arc42)
