@@ -68,7 +68,7 @@ This challenge aims to demonstrate the ease and potential of generating business
 ```mermaid
 %%{
   init: {
-    'flowchart': { 'curve': 'stepBefore' },
+    'flowchart': { 'curve': 'linear' },
     'theme': 'base',
     'themeVariables': {
       'primaryColor': '#00A5E1',
@@ -99,8 +99,8 @@ flowchart LR
 ```mermaid
 %%{
   init: {
-    'flowchart': { 'curve': 'stepBefore' },
     'theme': 'base',
+    'flowchart': { 'curve': 'stepAfter' },
     'themeVariables': {
       'primaryColor': '#00A5E1',
       'primaryTextColor': '#fff',
