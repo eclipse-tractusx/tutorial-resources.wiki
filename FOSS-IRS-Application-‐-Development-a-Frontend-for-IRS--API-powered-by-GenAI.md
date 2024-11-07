@@ -13,7 +13,11 @@ WIP WIP WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  
 This challenge focuses on developing a web client for interacting with the IRS and visualizing asset relationships according to Catena-X standards.
 The challenge mainly relates to the Industry Core IC ( [CX-0127 Part Instance 2.0.0](https://catenax-ev.github.io/docs/standards/CX-0127-IndustryCorePartInstance) )
 
-Challenge 1: Build a web client frontend, integrate it with the IRS, initiate IRS jobs, and display unstructured responses in the UI.
-Challenge 2: Extract and structure key asset relationships, displaying asset identifiers and connections as a graph.
-Challenge 3: Enrich the visualization with detailed Industry Core aspects (such as JIS, SerialPart, and Batch), providing comprehensive insight into asset relationships.
-This challenge offers an opportunity to work with advanced standards and data visualization in asset tracking.
+Challenge 1: 
+     Build a GenAI powered web client frontend, integrate it with the IRS, initiate IRS jobs, and display responses (JobResponses) in the UI.
+Challenge 2: 
+     Extract and structure twin relationships between companies, displaying asset identifiers and connections in a graph view.
+Challenge 3: 
+     Enrich the visualization with detailed Industry Core aspects (such as JIS, SerialPart, and Batch), providing comprehensive insight into asset relationships.
+
+This challenge offers an opportunity to work and understand core concepts with C-X standards and data visualization in asset tracking.
