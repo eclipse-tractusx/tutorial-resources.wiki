@@ -29,5 +29,18 @@ This challenge aims to demonstrate the ease and potential of generating business
 
 ## Surrounding Conditions 
 - [IRS Repository](https://github.com/eclipse-tractusx/item-relationship-service)
+- [IRS OpenAPI](https://eclipse-tractusx.github.io/item-relationship-service/docs/swagger-ui/index.html)
 - [ARC42 architectural documentation](https://eclipse-tractusx.github.io/item-relationship-service/docs/#_architecture_documentation_arc42)
 - [Administration Guide](https://eclipse-tractusx.github.io/item-relationship-service/docs/#_administration_guide)
+- [Tutorial resources](TODO)
+
+## How to prepare for the challenge
+- Ensure that your DEV machine has at least 16 GB of RAM as well as a quad-core CPU
+- Install your favorite IDE to your local DEV machine
+- Ensure that you have access to your github account
+- Install [Insomnia REST](https://insomnia.rest/download) on your local machine
+- Familiarize yourself with the IRS OpenAPI
+- Choose your favorite LLM and the GenAI client to be used (GPT-4o,LLaMA, RoBERTa), (ChatGPT,Tabnine)
+
+## Questions and Answers
+
