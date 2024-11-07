@@ -30,3 +30,4 @@ This challenge aims to demonstrate the ease and potential of generating business
 ## Surrounding Conditions 
 - [IRS Repository](https://github.com/eclipse-tractusx/item-relationship-service)
 - [ARC42 architectural documentation](https://eclipse-tractusx.github.io/item-relationship-service/docs/#_architecture_documentation_arc42)
+- [Administration Guide](https://eclipse-tractusx.github.io/item-relationship-service/docs/#_administration_guide)
