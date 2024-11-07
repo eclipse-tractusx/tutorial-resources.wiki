@@ -44,3 +44,39 @@ This challenge aims to demonstrate the ease and potential of generating business
 
 ## Questions and Answers
 
+
+
+### Details Challenge 1: 
+
+
+### Details Challenge 2: 
+
+```mermaid
+%%{ init: { 'flowchart': { 'curve': 'stepBefore' } } }%%
+flowchart LR
+    subgraph Company_A
+       TWIN_A((   Vehicle   )) --> SLBAB(SingleLevelBOMAsBuilt) 
+    end
+    subgraph Company_B
+        SLBAB--> TWIN_B((Transmission))
+    end
+```
+
+### Details Challenge 3: 
+
+```mermaid
+%%{ init: { 'flowchart': { 'curve': 'stepBefore' } } }%%
+flowchart LR
+    subgraph Company_A
+      direction TB
+      TWIN_A((   Vehicle   )) --> SLBAB(SingleLevelBOMAsBuilt)  
+      TWIN_A -.-> SerialPart{SerialPart}
+    end
+    subgraph Company_B
+        direction TB
+        SLBAB(SingleLevelBOMAsBuilt)  --> TWIN_B((Transmission))
+        TWIN_B -.-> Batch{Batch}
+    end
+```
+
+
