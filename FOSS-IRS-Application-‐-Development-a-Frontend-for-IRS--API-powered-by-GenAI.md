@@ -21,7 +21,7 @@ Build a GenAI powered web client frontend, integrate it with the IRS, initiate I
 Extract and structure twin relationships between companies, displaying asset identifiers and connections in a graph view.
 
 ### Challenge 3: 
-Enrich the visualization with detailed Industry Core aspects (such as JIS, SerialPart, and Batch), providing comprehensive insight into asset relationships.
+Enrich the visualization with detailed Industry Core aspects (such as [JIS (JustInSequence)](https://github.com/eclipse-tractusx/sldt-semantic-models/blob/main/io.catenax.just_in_sequence_part/3.0.0/gen/JustInSequencePart.json), [SerialPart](https://github.com/eclipse-tractusx/sldt-semantic-models/blob/main/io.catenax.serial_part/3.0.0/gen/SerialPart.json), and [Batch](https://github.com/eclipse-tractusx/sldt-semantic-models/blob/main/io.catenax.batch/3.0.0/gen/Batch.json)), providing comprehensive insight into asset relationships.
 
 This challenge offers an opportunity to work and understand core concepts with C-X standards and data visualization in asset tracking.
 This challenge aims to demonstrate the ease and potential of generating business value and benefits through contributions to an open-source application, highlighting both the simplicity and satisfaction that can be achieved in this collaborative process.
