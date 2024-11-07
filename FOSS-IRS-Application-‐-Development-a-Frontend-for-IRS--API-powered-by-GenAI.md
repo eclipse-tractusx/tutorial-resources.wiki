@@ -37,12 +37,24 @@ This challenge aims to demonstrate the ease and potential of generating business
 ## How to prepare for the challenge
 - Ensure that your DEV machine has at least 16 GB of RAM as well as a quad-core CPU
 - Install your favorite IDE to your local DEV machine
-- Ensure that you have access to your github account
+- Ensure that you have access to your GitHub account
 - Install [Insomnia REST](https://insomnia.rest/download) on your local machine
-- Familiarize yourself with the IRS OpenAPI
-- Choose your favorite LLM and the GenAI client to be used (GPT-4o,LLaMA, RoBERTa), (ChatGPT,Tabnine)
+- Polish up on [OpenAPI3.1.0](https://swagger.io/specification/) and frontend web libraries like React, Angular Framework, Node,js, etc.
+- Familiarize yourself with the [IRS OpenAPI](https://eclipse-tractusx.github.io/item-relationship-service/docs/swagger-ui/index.html)
+- Choose your favorite LLM and the GenAI client to be used (GPT-4o,Llama, RoBERTa), (ChatGPT, Tabnine)
+- Familiarize yourself with the MUST [CX-0127 Industry Core: Part Instance 2.0.0](https://catenax-ev.github.io/docs/standards/CX-0127-IndustryCorePartInstance) and OPTIONAL [CX-0126 Industry Core: Part Type 2.0.0](https://catenax-ev.github.io/docs/standards/CX-0126-IndustryCorePartType)
 
 ## Questions and Answers
+|-|-|
+|Why is this event a challenge and not a workshop?|Within a workshop we would show you how to deploy a working DCM FOSS application and give you suggestions on how to utilize it for your business processes. Within this challenge we are working on fixing or rather upgrading DCM FOSS so we may conduct a workshop at the third community days.|
+|Whats the goal of this event?|Improve und upgrade the state of DCM FOSS and establish a group of at least three people that are willing to maintain the DCM FOSS application in the medium- to long-term.|
+|Who is the target audience of the DCM FOSS application?|Small and medium enterprises. The aim is to allow companies with a single IT-guy to participate easily within the Catena-X DCM usecase, without having to pay a big software vendor.|
+|What should I bring to the event?|Bring your DEV machine, admin rights to that machine, a working GitHub account and that sweet delicious brain of yours. |
+|Where can I find the Catena-X standards?| You can find released versions in the [standard library](https://catena-x.net/de/standard-library)|
+|When preparing for the challenge, what should I focus on?|Familiarize yourself with [the current state of the application](https://github.com/eclipse-tractusx/demand-capacity-mgmt) and [CX-0128 in Version 2.0.0](https://catena-x.net/de/standard-library) |
+|The standard library does not contain version 2.0.0, only version 1.0.0| Depending on when you read this, CX-0128 might not have been publicly released yet. |
+|How am I supposed to work on something without the most recent version of the corresponding standard?| Guides with access to all (even not yet released) standards will be present during the event.|
+
 
 
 
@@ -54,11 +66,15 @@ This challenge aims to demonstrate the ease and potential of generating business
 ```mermaid
 %%{ init: { 'flowchart': { 'curve': 'stepBefore' } } }%%
 flowchart LR
-    subgraph Company_A
+    subgraph "Wayne Enterprises"
        TWIN_A((   Vehicle   )) --> SLBAB(SingleLevelBOMAsBuilt) 
     end
-    subgraph Company_B
+    subgraph "Umbrella Corporation"
         SLBAB--> TWIN_B((Transmission))
+        TWIN_B--> SLBAB2(SingleLevelBOMAsBuilt) 
+    end
+     subgraph "Stark Industries"
+        SLBAB2--> TWIN_C((GearBox Shaft))
     end
 
 ```
@@ -68,12 +84,12 @@ flowchart LR
 ```mermaid
 %%{ init: { 'flowchart': { 'curve': 'stepBefore' } } }%%
 flowchart LR
-    subgraph Company_A
+    subgraph "Wayne Enterprises"
       direction TB
       TWIN_A((   Vehicle   )) --> SLBAB(SingleLevelBOMAsBuilt)  
       TWIN_A -.-> SerialPart(SerialPart)
     end
-    subgraph Company_B
+    subgraph "Umbrella Corporation"
         direction TB
         SLBAB(SingleLevelBOMAsBuilt)  --> TWIN_B((Transmission))
         TWIN_B --> SLBAB2(SingleLevelBOMAsBuilt)  
@@ -81,7 +97,7 @@ flowchart LR
     end
      subgraph Company_C
         direction TB 
-        SLBAB2--> TWIN_C((GearBox))
+        SLBAB2--> TWIN_C((GearBox Shaft))
         TWIN_C -.-> JIS(JustInSequence)
     end
 ```
