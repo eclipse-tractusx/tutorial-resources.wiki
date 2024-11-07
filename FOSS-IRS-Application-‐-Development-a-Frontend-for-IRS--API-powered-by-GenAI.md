@@ -71,18 +71,18 @@ flowchart LR
     subgraph Company_A
       direction TB
       TWIN_A((   Vehicle   )) --> SLBAB(SingleLevelBOMAsBuilt)  
-      TWIN_A -.-> SerialPart{SerialPart}
+      TWIN_A -.-> SerialPart(SerialPart)
     end
     subgraph Company_B
         direction TB
         SLBAB(SingleLevelBOMAsBuilt)  --> TWIN_B((Transmission))
-        TWIN_B -.-> Batch{Batch}
+        TWIN_B -.-> Batch{Batch]
         TWIN_B --> SLBAB2(SingleLevelBOMAsBuilt)  
     end
      subgraph Company_C
         direction TB 
         SLBAB2--> TWIN_C((GearBox))
-        TWIN_C -.-> JIS{JustInSequence}
+        TWIN_C -.-> JIS(JustInSequence)
     end
 ```
 
