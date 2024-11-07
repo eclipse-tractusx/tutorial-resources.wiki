@@ -64,7 +64,20 @@ This challenge aims to demonstrate the ease and potential of generating business
 ### Details Challenge 2: 
 
 ```mermaid
-%%{ init: { 'flowchart': { 'curve': 'stepBefore' } } }%%
+%%{
+  init: {
+    'flowchart': { 'curve': 'stepBefore' },
+    'theme': 'base',
+    'themeVariables': {
+      'primaryColor': '#00A5E1',
+      'primaryTextColor': '#fff',
+      'primaryBorderColor': '#8A9DB3',
+      'lineColor': '#374656',
+      'secondaryColor': '#D7E9F4',
+      'tertiaryColor': '#F0F8FF'
+    }
+  }
+}%%
 flowchart LR
     subgraph "Wayne Enterprises"
        TWIN_A((   Vehicle   )) --> SLBAB(SingleLevelBOMAsBuilt) 
@@ -82,7 +95,20 @@ flowchart LR
 ### Details Challenge 3: 
 
 ```mermaid
-%%{ init: { 'flowchart': { 'curve': 'stepBefore' } } }%%
+%%{
+  init: {
+    'flowchart': { 'curve': 'stepBefore' },
+    'theme': 'base',
+    'themeVariables': {
+      'primaryColor': '#00A5E1',
+      'primaryTextColor': '#fff',
+      'primaryBorderColor': '#8A9DB3',
+      'lineColor': '#374656',
+      'secondaryColor': '#D7E9F4',
+      'tertiaryColor': '#F0F8FF'
+    }
+  }
+}%%
 flowchart LR
     subgraph "Wayne Enterprises"
       direction TB
@@ -95,7 +121,7 @@ flowchart LR
         TWIN_B --> SLBAB2(SingleLevelBOMAsBuilt)  
         TWIN_B -.-> Batch(Batch)
     end
-     subgraph Company_C
+     subgraph "Stark Industries"
         direction TB 
         SLBAB2--> TWIN_C((GearBox Shaft))
         TWIN_C -.-> JIS(JustInSequence)
