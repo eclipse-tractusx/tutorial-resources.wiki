@@ -5,7 +5,7 @@
 - [What is this challenge about?](#what-is-this-challenge-about)
 - [Surrounding Conditions](#surrounding-conditions)
 - [How to prepare for the challenge](#how-to-prepare-for-the-challenge)
-- [Questions and Answers](#questions-and-answers)
+- [FAQ](#faq)
 
 
 ## What is this challenge about?
@@ -44,9 +44,11 @@ This challenge aims to demonstrate the ease and potential of generating business
 - Choose your favorite LLM and the GenAI client to be used (GPT-4o,Llama, RoBERTa), (ChatGPT, Tabnine)
 - Familiarize yourself with the MUST [CX-0127 Industry Core: Part Instance 2.0.0](https://catenax-ev.github.io/docs/standards/CX-0127-IndustryCorePartInstance) and OPTIONAL [CX-0126 Industry Core: Part Type 2.0.0](https://catenax-ev.github.io/docs/standards/CX-0126-IndustryCorePartType)
 
-## Questions and Answers
-|-|-|
-|Why is this event a challenge and not a workshop?|Within a workshop we would show you how to deploy a working DCM FOSS application and give you suggestions on how to utilize it for your business processes. Within this challenge we are working on fixing or rather upgrading DCM FOSS so we may conduct a workshop at the third community days.|
+## FAQ
+
+|Question|Answer|
+|--|--|
+|Why is this event a challenge and not a workshop?| |
 |Whats the goal of this event?|Improve und upgrade the state of DCM FOSS and establish a group of at least three people that are willing to maintain the DCM FOSS application in the medium- to long-term.|
 |Who is the target audience of the DCM FOSS application?|Small and medium enterprises. The aim is to allow companies with a single IT-guy to participate easily within the Catena-X DCM usecase, without having to pay a big software vendor.|
 |What should I bring to the event?|Bring your DEV machine, admin rights to that machine, a working GitHub account and that sweet delicious brain of yours. |
