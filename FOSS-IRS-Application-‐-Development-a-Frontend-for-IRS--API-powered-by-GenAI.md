@@ -76,8 +76,8 @@ flowchart LR
     subgraph Company_B
         direction TB
         SLBAB(SingleLevelBOMAsBuilt)  --> TWIN_B((Transmission))
-        TWIN_B -.-> Batch{Batch]
         TWIN_B --> SLBAB2(SingleLevelBOMAsBuilt)  
+        TWIN_B -.-> Batch(Batch)
     end
      subgraph Company_C
         direction TB 
