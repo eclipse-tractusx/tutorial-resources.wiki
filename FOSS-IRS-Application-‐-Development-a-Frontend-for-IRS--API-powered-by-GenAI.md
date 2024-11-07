@@ -60,6 +60,7 @@ flowchart LR
     subgraph Company_B
         SLBAB--> TWIN_B((Transmission))
     end
+
 ```
 
 ### Details Challenge 3: 
@@ -76,6 +77,12 @@ flowchart LR
         direction TB
         SLBAB(SingleLevelBOMAsBuilt)  --> TWIN_B((Transmission))
         TWIN_B -.-> Batch{Batch}
+        TWIN_B --> SLBAB2(SingleLevelBOMAsBuilt)  
+    end
+     subgraph Company_C
+        direction TB 
+        SLBAB2--> TWIN_C((GearBox))
+        TWIN_C -.-> JIS{JustInSequence}
     end
 ```
 
