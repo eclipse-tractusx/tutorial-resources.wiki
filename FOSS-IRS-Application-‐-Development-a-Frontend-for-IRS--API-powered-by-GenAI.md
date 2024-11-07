@@ -48,17 +48,12 @@ This challenge aims to demonstrate the ease and potential of generating business
 
 |Question|Answer|
 |--|--|
-|Why is this event a challenge and not a workshop?| |
-|Whats the goal of this event?|Improve und upgrade the state of DCM FOSS and establish a group of at least three people that are willing to maintain the DCM FOSS application in the medium- to long-term.|
-|Who is the target audience of the DCM FOSS application?|Small and medium enterprises. The aim is to allow companies with a single IT-guy to participate easily within the Catena-X DCM usecase, without having to pay a big software vendor.|
-|What should I bring to the event?|Bring your DEV machine, admin rights to that machine, a working GitHub account and that sweet delicious brain of yours. |
-|Where can I find the Catena-X standards?| You can find released versions in the [standard library](https://catena-x.net/de/standard-library)|
-|When preparing for the challenge, what should I focus on?|Familiarize yourself with [the current state of the application](https://github.com/eclipse-tractusx/demand-capacity-mgmt) and [CX-0128 in Version 2.0.0](https://catena-x.net/de/standard-library) |
-|The standard library does not contain version 2.0.0, only version 1.0.0| Depending on when you read this, CX-0128 might not have been publicly released yet. |
-|How am I supposed to work on something without the most recent version of the corresponding standard?| Guides with access to all (even not yet released) standards will be present during the event.|
-
-
-
+|Why is this event a challenge and not a workshop?| Our goal with this challenge is to provide you with an empirical experience of how quickly results and value can be delivered. By implementing the Industry Core Standard practically and visualizing it, you'll gain a hands-on understanding of its principles.|
+|What's the goal of this stream?|The goal of this stream is to showcase the value and benefits of using Industry Core standards in consuming a part chain, while demonstrating the impact of contributing to an open-source application.|
+|Who is the target audience of the stream?| Developers, IT consultants, tech enthusiasts, AI enthusiasts, and anyone interested in the topic |
+|What should I bring to the event?|Bring your DEV machine, admin rights to that machine, a working GitHub account and your favorite IDE |
+|Where can I find the Catena-X standards?| You can find released versions here: [CX-Jupiter Standard library](https://catenax-ev.github.io/docs/standards/overview)|
+|When preparing for the challenge, what should I focus on?| Refer to the section [How to prepare for the challenge](#how-to-prepare-for-the-challenge) |
 
 ### Details Challenge 1: 
 
