@@ -57,6 +57,24 @@ This challenge aims to demonstrate the ease and potential of generating business
 
 ### Details Challenge 1: 
 
+```mermaid
+sequenceDiagram
+    actor  user as User
+    participant api as IRS API
+
+
+    user ->> api: Register job : POST /irs/jobs
+    activate api
+    api -->> user : (201) id
+    deactivate api
+
+    user ->> api: Get Job By Id : GET /irs/jobs/{id}
+    activate api
+    api -->> user : (200) JobRepoonse (json)
+    deactivate api
+``` 
+
+
 
 ### Details Challenge 2: 
 
