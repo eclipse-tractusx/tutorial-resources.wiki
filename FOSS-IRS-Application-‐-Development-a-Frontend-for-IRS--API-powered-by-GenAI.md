@@ -1,5 +1,3 @@
-# WIP WIP WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP WIP  WIP 
-
 ## Table of Contents
 
 - [What is this challenge about?](#what-is-this-challenge-about)
