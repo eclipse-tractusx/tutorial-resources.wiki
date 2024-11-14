@@ -91,7 +91,12 @@ sequenceDiagram
     deactivate api
 ``` 
 
-#### IRS API 
+#### IRS API Flow 
+
+##### Register Job 
+
+In the IRS, a job can be registered to retrieve a distributed PartChain within the data space. To initiate this, an appropriate job is registered. The desired job result from the data space can be precisely specified by using parameters that accurately define the outcome of the query.
+
 
 ```json
 POST /irs/jobs
