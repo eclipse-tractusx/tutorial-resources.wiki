@@ -58,8 +58,17 @@ This challenge aims to demonstrate the ease and potential of generating business
 
 ### Details Challenge 1: IRS Integration and Initial Visualization
 
+#### Goals: 
+# Getting familiar with IRS API 
+# Understanding elements of the JobReponse 
+# Visualize the semantic artifacts from the JobReponse 
+# Get in contact with the semantic models, shells of the industry core standard 
+
+#### Procedure: 
+
 1. Develop a user interface (UI) for a web application.
 2. Integrate the IRS API within the web application.
+   2.1 https://eclipse-tractusx.github.io/item-relationship-service/docs/swagger-ui/index.html
 3. Register an IRS job with all required semantic models.
 4. Check the JobResponse for completion.
 5. Retrieve the IRS JobResponse.
@@ -82,6 +91,34 @@ sequenceDiagram
     deactivate api
 ``` 
 
+#### IRS API 
+
+```json
+POST /irs/jobs
+
+{
+  "aspects": [
+    "urn:samm:io.catenax.single_level_bom_as_built:3.0.0#SingleLevelBomAsBuilt",
+    "urn:samm:io.catenax.single_level_bom_as_built:3.0.0#SerialPart",
+    "urn:samm:io.catenax.single_level_bom_as_built:3.0.0#Batch",
+    "urn:samm:io.catenax.single_level_bom_as_built:3.0.0#JustInSequence",
+  ],
+  "auditContractNegotiation": true,
+  "bomLifecycle": "asBuilt",
+  "callbackUrl": "https://hostname.com/callback?id={id}&state={state}",
+  "collectAspects": true,
+  "depth": 3,
+  "direction": "downward",
+  "key": {
+    "bpn": "${BPNL}",
+    "globalAssetId": "${globalAssetId}"
+  }
+}
+```
+
+|No|BPNL|globalAssetId|
+|--|--|--|  
+||BPNL...|urn...|
 
 
 ### Details Challenge 2: 
