@@ -125,6 +125,27 @@ POST /irs/jobs
 |--|--|--|  
 ||BPNL...|urn...|
 
+##### Request job response 
+
+Polling a job until job state is equals "COMPLETED" ( "job":"state": "COMPLETED") 
+
+
+```json
+GET /irs/jobs/{id}?returnUncompletedJob=true
+```
+
+|Object| Description|
+|---|---|
+|"job"| Main process for retrieving asset information Includes: Creation and completion dates (createdOn, completedOn) / Possible error message exception) / requested parameters / job status (state) / Summary of asynchronously retrieved items (summary) |
+|"relationships"| Describes the relationship between objects within the Catena-X ecosystem. A parent object (catenaXId) is linked to a child object (childCatenaXId). Quantity of the child element (quantity) |
+|"shells" | Includes metadata about a digital twin. Subordinate information includes submodelDescriptors, providing information of attached Semantic models| 
+|"submodels"| Provides a detailed description of a product aspect (e.g., bill of materials). | 
+|"tombstones"| Documents errors or issues in processing twins or submodels. Includes: catenaXId of the affected object. Request URL (endpointURL)
+The processingError object describes the issue's cause (e.g., schema validation error).| 
+
+
+
+
 
 ### Details Challenge 2: 
 
