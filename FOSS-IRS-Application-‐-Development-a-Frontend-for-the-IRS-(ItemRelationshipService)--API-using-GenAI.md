@@ -14,7 +14,7 @@ Visualization of an Industry Core Standard-Compliant PartChain, provided in the 
 This challenge focuses on developing a web client, powered by GenAI, for interacting with the IRS and visualizing asset relationships according to Catena-X standards.
 The challenge mainly relates to the Industry Core IC ( [CX-0127 Part Instance 2.0.0](https://catenax-ev.github.io/docs/standards/CX-0127-IndustryCorePartInstance) ) standard. 
 
-### Challenge 1: 
+### Challenge 1: IRS Integration and Initial Visualization
     
 Build a GenAI powered web client frontend, integrate it with the IRS, initiate IRS jobs, and display responses (JobResponses) in the UI.
 
@@ -56,7 +56,14 @@ This challenge aims to demonstrate the ease and potential of generating business
 |Where can I find the Catena-X standards?| You can find released versions here: [CX-Jupiter Standard library](https://catenax-ev.github.io/docs/standards/overview)|
 |When preparing for the challenge, what should I focus on?| Refer to the section [How to prepare for the challenge](#how-to-prepare-for-the-challenge) |
 
-### Details Challenge 1: 
+### Details Challenge 1: IRS Integration and Initial Visualization
+
+1. Develop a user interface (UI) for a web application.
+2. Integrate the IRS API within the web application.
+3. Register an IRS job with all required semantic models.
+4. Check the JobResponse for completion.
+5. Retrieve the IRS JobResponse.
+6. Visualize the JobResponse JSON in the UI.
 
 ```mermaid
 sequenceDiagram
