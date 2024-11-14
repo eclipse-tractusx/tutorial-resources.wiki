@@ -59,10 +59,10 @@ This challenge aims to demonstrate the ease and potential of generating business
 ### Details Challenge 1: IRS Integration and Initial Visualization
 
 #### Goals: 
-# Getting familiar with IRS API 
-# Understanding elements of the JobReponse 
-# Visualize the semantic artifacts from the JobReponse 
-# Get in contact with the semantic models, shells of the industry core standard 
+* Getting familiar with IRS API 
+* Understanding elements of the JobReponse 
+* Visualize the semantic artifacts from the JobReponse 
+* Get in contact with the semantic models, shells of the industry core standard 
 
 #### Procedure: 
 
