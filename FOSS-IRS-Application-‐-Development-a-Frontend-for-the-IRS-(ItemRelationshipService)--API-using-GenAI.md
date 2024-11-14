@@ -139,7 +139,7 @@ GET /irs/jobs/{id}?returnUncompletedJob=true
 |"job"| Main process for retrieving asset information Includes: Creation and completion dates (createdOn, completedOn) / Possible error message exception) / requested parameters / job status (state) / Summary of asynchronously retrieved items (summary) |
 |"relationships"| Describes the relationship between objects within the Catena-X ecosystem. A parent object (catenaXId) is linked to a child object (childCatenaXId). Quantity of the child element (quantity) |
 |"shells" | Includes metadata about a digital twin. Subordinate information includes submodelDescriptors, providing information of attached Semantic models| 
-|"submodels"| Provides a detailed description of a product aspect (e.g., bill of materials). | 
+|"submodels"| A submodel is a structured data model that represents specific aspects or characteristics of an asset or product. Submodels provide detailed information about different aspects of the asset, such as technical specifications, lifecycle data, material composition, or service-related information.| 
 |"tombstones"| Documents errors or issues in processing twins or submodels. Includes: catenaXId of the affected object. Request URL (endpointURL)
 The processingError object describes the issue's cause (e.g., schema validation error).| 
 
