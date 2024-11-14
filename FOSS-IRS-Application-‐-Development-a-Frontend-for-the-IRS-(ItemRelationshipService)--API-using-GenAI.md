@@ -5,6 +5,9 @@
 - [How to prepare for the challenge](#how-to-prepare-for-the-challenge)
 - [FAQ](#faq)
 
+## Objective 
+
+Visualization of an Industry Core Standard-Compliant PartChain, provided in the CATENA-X Data Space according to Data Sovereignty Principles.
 
 ## What is this challenge about?
 
