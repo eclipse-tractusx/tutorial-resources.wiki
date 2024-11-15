@@ -43,6 +43,7 @@ This challenge aims to demonstrate the ease and potential of generating business
 - Polish up on [OpenAPI3.1.0](https://swagger.io/specification/) and frontend web libraries like React, Angular Framework, Node,js, etc.
 - Familiarize yourself with the [IRS OpenAPI](https://eclipse-tractusx.github.io/item-relationship-service/docs/swagger-ui/index.html)
 - Choose your favorite LLM and the GenAI client to be used (GPT-4o,Llama, RoBERTa), (ChatGPT, Tabnine)
+- Familiarize yourself with the [Industry Core KIT](https://eclipse-tractusx.github.io/docs-kits/kits/Industry%20Core%20Kit/Business%20View%20Industry%20Core%20Kit)
 - Familiarize yourself with the MUST [CX-0127 Industry Core: Part Instance 2.0.0](https://catenax-ev.github.io/docs/standards/CX-0127-IndustryCorePartInstance) and OPTIONAL [CX-0126 Industry Core: Part Type 2.0.0](https://catenax-ev.github.io/docs/standards/CX-0126-IndustryCorePartType)
 
 ## FAQ
