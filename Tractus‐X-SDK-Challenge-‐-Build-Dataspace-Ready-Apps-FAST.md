@@ -76,7 +76,7 @@ The latest version of the SDK shall be used `>0.0.4`
 
 Simply import the modules like that:
 
-```
+```python
 from tractusx_sdk import dataspace
 from tractusx_sdk import industry
 
@@ -85,7 +85,7 @@ from tractusx_sdk import industry
 
 Then you can do things like this:
 
-```
+```python
 from tractusx_sdk.dataspace.services.connector import EdcService
 
 
