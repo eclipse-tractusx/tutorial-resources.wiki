@@ -96,3 +96,12 @@ edcService.getCatalog()
 ```
 
 
+# The Challenges
+
+
+This are the propose challenges that you can do depending on your level of programming skills
+
+
+> [!CAUTIION]
+> Challenge Details will be released on the day of the event
+
