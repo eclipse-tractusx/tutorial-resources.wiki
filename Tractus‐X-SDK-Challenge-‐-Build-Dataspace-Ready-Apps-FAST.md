@@ -1,25 +1,46 @@
 # Tractus-X SDK Challenge
 
-The Tractus-X SDK challange consists of a programming hackathon for Junior Tractus-X Developers and for Senior Developers that have a long way developing apps in Tractus-X...
+The [Tractus-X](https://github.com/eclipse-tractusx/tractusx-sdk) SDK challange consists of a Python programming hackathon for Junior Tractus-X Developers and for Senior Developers that have a long way developing apps in Tractus-X...
 
 ## What is the Tractus-X?
 
-The Eclipse Tractus-X SDK is a use case agnostic library crafted by the dataspace building community for the community. It facilitates developers on their tasks of developing use case applications, speeding the development and reducing the complexity of using the several dataspace components which Eclipse Tractus-X offers. 
+The [Eclipse Tractus-X SDK](https://github.com/eclipse-tractusx/tractusx-sdk) is a modular use case agnostic library crafted by the dataspace building community for the community. It facilitates developers on their tasks of developing use case applications, speeding the development and reducing the complexity of using the several dataspace components which Eclipse Tractus-X offers. 
 
 It makes maintenance easy on a long run, and enables companies to produce their own dataspace ready applications faster and easier for certification. Allowing the developer to combine the "Building Blocks" in the way he desires in order to fulfill the requirements he has.
 
 The Tractus-X SDK is builded replicating what the Industry Core KIT aims to provide: Interoperability for the use cases and reduction of development cost when adopting new use cases.
 
+It was developed in Python to facilitate the understanding of the algorithms and the code. It is available in PyPi and can be used in multiple scenarios:
+
+- Pipelines
+- Jupiter Notebooks (AI, Data Analytics)
+- Scripting
+- Microservices (FastAPI, Flask)
+- Cloud (Lambdas)
+
 ## What does it offer?
 
 The SDK Package is composed of three main modules:
 
-- Dataspace Module
+- **Dataspace Module**
    - Enable connection to running Tractus-X Connectors and any other operation needed for executing a "minimal" dataspace exchange.
-- Industry Module
+- **Industry Module**
    - Enable connection and handling of AAS compliant servers like the "Tractus-X Digital Twin Registry"
-- Extension Module
+- **Extension Module**
    - Allows the extension of the SDK if more use cases want to be built or other components want to be integrated in the future.
+
+
+## Installation & Download
+
+The Tractus-X SDK is available at PyPi to download via pip:
+https://pypi.org/project/tractusx-sdk/
+
+```
+pip install tractusx-sdk
+```
+
+The latest version of the SDK shall be used `>0.0.4`
+
 
 
 
