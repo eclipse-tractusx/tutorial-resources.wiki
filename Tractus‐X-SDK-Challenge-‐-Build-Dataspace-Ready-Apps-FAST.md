@@ -2,7 +2,19 @@
 
 The [Tractus-X](https://github.com/eclipse-tractusx/tractusx-sdk) SDK challange consists of a Python programming hackathon for Junior Tractus-X Developers and for Senior Developers that have a long way developing apps in Tractus-X...
 
-## What is the Tractus-X?
+
+# Requirements
+
+- A computer with following requirements installed:
+  - `Python 3.12`: https://www.python.org/downloads/release/python-31210/
+  - `Visual Studio Code`: https://code.visualstudio.com/download
+  - `Git Bash or Similar`: https://git-scm.com/downloads
+
+- (OPTIONAL) In case it is not provided for you at the workshop:
+  - `Tractus-X Umbrella (only minimal Data Exchange Components)`: https://github.com/eclipse-tractusx/tractus-x-umbrella/blob/main/charts/umbrella/values-adopter-data-exchange.yaml
+
+
+## What is the Tractus-X SDK?
 
 The [Eclipse Tractus-X SDK](https://github.com/eclipse-tractusx/tractusx-sdk) is a modular use case agnostic library crafted by the dataspace building community for the community. It facilitates developers on their tasks of developing use case applications, speeding the development and reducing the complexity of using the several dataspace components which Eclipse Tractus-X offers. 
 
@@ -41,6 +53,8 @@ pip install tractusx-sdk
 
 The latest version of the SDK shall be used `>0.0.4`
 
+
+## How to use it?
 
 
 
