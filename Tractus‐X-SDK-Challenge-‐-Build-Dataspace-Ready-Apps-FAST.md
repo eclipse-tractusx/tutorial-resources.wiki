@@ -5,14 +5,32 @@ The [Tractus-X](https://github.com/eclipse-tractusx/tractusx-sdk) SDK challange 
 
 # Requirements
 
+- Some basic knowledge in Python & Object Oriented Programming, please do some tutorials: 
+     - https://www.w3schools.com/python/
+     - Python Documentation: https://docs.python.org/3/tutorial/index.html
+
 - A computer with following requirements installed:
   - `Python 3.12`: https://www.python.org/downloads/release/python-31210/
   - `Visual Studio Code`: https://code.visualstudio.com/download
   - `Git Bash or Similar`: https://git-scm.com/downloads
+  - Your Favorite API Collection App:
+      - Bruno: https://www.usebruno.com/downloads
+      - Insomnia: https://insomnia.rest/download
+      - Postman: https://www.postman.com/downloads/
 
 - (OPTIONAL) In case it is not provided for you at the workshop:
-  - `Tractus-X Umbrella (only minimal Data Exchange Components)`: https://github.com/eclipse-tractusx/tractus-x-umbrella/blob/main/charts/umbrella/values-adopter-data-exchange.yaml
-
+  - `Tractus-X Umbrella` (only minimal Data Exchange Components) deployed in a local DNS accessible Kubernetes Cluster (e.g. Minikube): https://github.com/eclipse-tractusx/tractus-x-umbrella/blob/main/charts/umbrella/values-adopter-data-exchange.yaml
+     - Provider:
+       - 1x Tractus-X Connector
+       - 1x Digital Twin Registry
+       - 1x Simple Data Backend / Industry Core Hub
+     - Consumer
+       - 1x Tractus-X Connector
+     - Operator
+       - BPN DID Resolution Service
+       - Stub DIM Wallet
+ 
+- Access to internet to download the library with pip.
 
 ## What is the Tractus-X SDK?
 
@@ -35,7 +53,7 @@ It was developed in Python to facilitate the understanding of the algorithms and
 The SDK Package is composed of three main modules:
 
 - **Dataspace Module**
-   - Enable connection to running Tractus-X Connectors and any other operation needed for executing a "minimal" dataspace exchange.
+   - Enable connection & usage to running multi version Tractus-X Connectors and any other operation needed for executing a "minimal" dataspace exchange.
 - **Industry Module**
    - Enable connection and handling of AAS compliant servers like the "Tractus-X Digital Twin Registry"
 - **Extension Module**
@@ -56,7 +74,25 @@ The latest version of the SDK shall be used `>0.0.4`
 
 ## How to use it?
 
+Simply import the modules like that:
+
+```
+from tractusx_sdk import dataspace
+from tractusx_sdk import industry
+
+```
 
 
+Then you can do things like this:
+
+```
+from tractusx_sdk.dataspace.services.connector import EdcService
+
+
+edcService = EdcService(version="v0_9_0",url="<<CONNECTOR_URL>>")
+
+edcService.getCatalog()
+
+```
 
 
