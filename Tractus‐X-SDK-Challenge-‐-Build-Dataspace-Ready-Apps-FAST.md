@@ -2,6 +2,9 @@
 
 The [Tractus-X](https://github.com/eclipse-tractusx/tractusx-sdk) SDK challange consists of a Python programming hackathon for Junior Tractus-X Developers and for Senior Developers that have a long way developing apps in Tractus-X...
 
+The objective of this challenge is to show how can the Tractus-X SDK help to speed up the development and reduce the complexity of the dataspace technology adoption. 
+
+Please read the 
 
 # Requirements
 
@@ -18,7 +21,7 @@ The [Tractus-X](https://github.com/eclipse-tractusx/tractusx-sdk) SDK challange 
       - Insomnia: https://insomnia.rest/download
       - Postman: https://www.postman.com/downloads/
 
-- (OPTIONAL) In case it is not provided for you at the workshop:
+- (OPTIONAL) In case it is not provided for you at the workshop (at 22.05-23.05 will be provided):
   - `Tractus-X Umbrella` (only minimal Data Exchange Components) deployed in a local DNS accessible Kubernetes Cluster (e.g. Minikube): https://github.com/eclipse-tractusx/tractus-x-umbrella/blob/main/charts/umbrella/values-adopter-data-exchange.yaml
      - Provider:
        - 1x Tractus-X Connector
