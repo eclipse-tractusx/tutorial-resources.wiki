@@ -2,9 +2,13 @@
 
 The [Tractus-X](https://github.com/eclipse-tractusx/tractusx-sdk) SDK challange consists of a Python programming hackathon for Junior Tractus-X Developers and for Senior Developers that have a long way developing apps in Tractus-X...
 
-The objective of this challenge is to show how can the Tractus-X SDK help to speed up the development and reduce the complexity of the dataspace technology adoption. The main objective is to develop an simple application/script with the SDK and interact with the Tractus-X Connector and Tractus-X Digital Twin Registry.
+The objective of this challenge is to show how can the Tractus-X SDK help to speed up the development and reduce the complexity of the dataspace technology adoption. The main objective is to develop a simple application/script with the SDK and interact with the Tractus-X Connector and Tractus-X Digital Twin Registry.
 
-Please read the [requirements](#requirements).
+Some development challenges with different difficulty levels will be provided.
+
+Before you start, please read the [requirements](#requirements) and understand how to install the library.
+
+If you have the library installed, then you can jump to [The Challenges](#the-challenges) section to start!
 
 # Requirements
 
