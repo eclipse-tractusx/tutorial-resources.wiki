@@ -14,7 +14,7 @@ The [Tractus-X](https://github.com/eclipse-tractusx/tractusx-sdk) SDK challange 
   - `Visual Studio Code`: https://code.visualstudio.com/download
   - `Git Bash or Similar`: https://git-scm.com/downloads
   - Your Favorite API Collection App:
-      - Bruno: https://www.usebruno.com/downloads
+      - Bruno (recommended): https://www.usebruno.com/downloads
       - Insomnia: https://insomnia.rest/download
       - Postman: https://www.postman.com/downloads/
 
