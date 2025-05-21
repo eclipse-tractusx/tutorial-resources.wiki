@@ -103,12 +103,112 @@ edcService.getCatalog()
 ```
 
 
-# The Challenges
 
 
-This are the propose challenges that you can do depending on your level of programming skills
+# The Challenge
 
+**Our aim is to empower you to use the Tractus-X SDK to create the foundation of a decentralized social network.** In this challenge, you will focus on building a single **Digital Twin** that encapsulates your user profile, posts, and friend connections. To facilitate this, we will provide you with access to essential Tractus-X components: a **Connector**, a **Digital Twin Registry (DTR)**, and a **centralized Submodel Service**.
 
-> [!CAUTION]
-> Challenge Details will be released on the day of the event
+This challenge offers a hands-on opportunity to explore the practical applications of decentralized identity and data management within the Tractus-X ecosystem.
+
+### What You'll Build
+
+-   A **Digital Twin** representing a social network user.
+-   This Twin will include:
+    -   Your **user profile** information.
+    -   A collection of your **posts**.
+    -   A list of your **friends**.
+-   You will publish this Twin and make it discoverable using the provided Tractus-X infrastructure.
+
+### Resources Provided
+
+-   Access to a pre-configured **Tractus-X Connector**.
+-   Access to a **Digital Twin Registry (DTR)**.
+-   Access to a **centralized Submodel Service**.
+-   Relevant documentation and guides for the Tractus-X SDK.
+- **Base definitions for the Profile, Post, and Friend submodels** that you will need to modify.
+
+### Team Collaboration (Optional)
+
+This challenge can be effectively completed by an individual or a team of two, allowing for a focused approach:
+
+-   **Backend Developer Focus:**
+    
+    -   Dive deep into the Tractus-X SDK.
+    -   Implement and manage the Digital Twin for the social profile.
+    -   Modify and extend the provided **Profile, Posts, and Friends submodels**.
+    -   Configure and utilize the Connector for data exposure.
+    -   Interact with the DTR and Submodel Service.
+    -   Essentially, build the data backbone and service layer of the social profile.
+-   **Frontend Developer Focus:**
+    
+    -   Design and develop the user interface for the social network profile.
+    -   Visualize the data (profile information, posts, friends) managed by the backend.
+    -   Enable user interactions for creating/updating profile information and posts.
+    -   **Consider leveraging or adapting a base frontend application potentially available from an "Industry Core Hub" or similar shared resource environment if provided by the challenge organizers.** This can provide a starting point for UI components and API integration.
+    -   Collaborate closely with the backend developer to define and consume APIs for the social profile data.
+
+### What You Will Learn
+
+By successfully completing this challenge, you will gain practical experience and understanding in:
+
+-   **Core Tractus-X SDK Usage:** Become proficient in using the fundamental aspects of the SDK to develop applications.
+-   **Connector Operations:** Learn how to utilize a Connector to manage and expose your Digital Twin, enabling data sharing in a controlled manner.
+-   **Digital Twin Registry (DTR) Interaction:** Understand the role of the DTR and gain hands-on experience in registering and discovering Digital Twins.
+-   **Digital Twin Design:** Develop skills in structuring data within a Digital Twin to represent real-world (or digital) entities like a social profile.
+-   **Submodel Implementation:** Learn how to define and use submodels to organize and manage specific datasets (e.g., profile information, posts) within your Twin.
+-   **Decentralized Concepts:** Get a foundational understanding of how Tractus-X enables decentralized identity and data sovereignty principles in a social network context.
+
+### Submodels
+
+#### Profile
+
+**semanticId**: `urn:tractusx:socialnetwork.profile:1.0.0#Profile`
+
+```json
+{
+	"profileId": "urn:uuid:aafcc3a3-9700-44eb-8981-08fa69f2b60f",
+	"profileName":"Carlos",
+	"businessName": "LKS Next",
+	"businessPartner": "BPNL50096894aNXY"
+}
+```
+
+#### Posts
+
+**semanticId**: `urn:tractusx:socialnetwork.posts:1.0.0#Posts`
+
+```json
+{
+	"postsId": "urn:uuid:580d3adf-1981-44a0-a214-13d6ceed9379",
+	"posts": [
+		{
+			"postId":"urn:uuid:055c1128-0375-47c8-98de-7cf802c3241d",
+			"content": "Eclipse Tractus-X Where we build dataspaces!",
+			"createdOn": "2022-02-03",
+			"lastModifiedOn": "2022-02-03T14:48:54.709Z"
+		}
+	]
+}
+```
+
+#### Friends
+
+**semanticId**: `urn:tractusx:socialnetwork.friends:1.0.0#Friend`
+
+```json
+{
+	"friendsId": "urn:uuid:78893046-2370-4c53-ae01-96777b137256",
+	"friends": [
+		{
+			"friendId":"urn:uuid:aafcc3a3-9700-44eb-8981-08fa69f2b60f",
+			"postsId": "urn:uuid:580d3adf-1981-44a0-a214-13d6ceed9379",
+			"profileName":"Carlos",
+			"businessName": "LKS Next",
+			"businessPartner": "BPNL50096894aNXY"
+		}
+	]
+}
+```
+
 
