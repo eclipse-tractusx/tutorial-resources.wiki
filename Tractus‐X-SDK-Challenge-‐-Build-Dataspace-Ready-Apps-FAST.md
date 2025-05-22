@@ -81,28 +81,7 @@ The latest version of the SDK shall be used `>0.0.4`
 
 ## How to use it?
 
-Simply import the modules like that:
-
-```python
-from tractusx_sdk import dataspace
-from tractusx_sdk import industry
-
-```
-
-
-Then you can do things like this:
-
-```python
-from tractusx_sdk.dataspace.services.connector import EdcService
-
-
-edcService = EdcService(version="v0_9_0",url="<<CONNECTOR_URL>>")
-
-edcService.getCatalog()
-
-```
-
-
+SDK Usage Tutorial: https://github.com/eclipse-tractusx/tractusx-sdk/tree/docs/sdk-usage/docs/user
 
 
 # The Challenge
