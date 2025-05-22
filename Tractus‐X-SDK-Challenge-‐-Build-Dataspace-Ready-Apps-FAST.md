@@ -152,6 +152,7 @@ By successfully completing this challenge, you will gain practical experience an
 	"businessPartner": "BPNL50096894aNXY"
 }
 ```
+*profileId = global_id*
 
 #### Posts
 
@@ -171,6 +172,8 @@ By successfully completing this challenge, you will gain practical experience an
 }
 ```
 
+*postsId = global_id*
+
 #### Friends
 
 **semanticId**: `urn:samm:io.tractusx.socialnetwork_friends:1.0.0#Friend`
@@ -189,5 +192,7 @@ By successfully completing this challenge, you will gain practical experience an
 	]
 }
 ```
+
+*friendsId = global_id*
 
 
