@@ -163,7 +163,7 @@ By successfully completing this challenge, you will gain practical experience an
 
 #### Profile
 
-**semanticId**: `urn:tractusx:socialnetwork.profile:1.0.0#Profile`
+**semanticId**: `urn:samm:io.tractusx.socialnetwork_profile:1.0.0#Profile`
 
 ```json
 {
@@ -176,7 +176,7 @@ By successfully completing this challenge, you will gain practical experience an
 
 #### Posts
 
-**semanticId**: `urn:tractusx:socialnetwork.posts:1.0.0#Posts`
+**semanticId**: `urn:samm:io.tractusx.socialnetwork_posts:1.0.0#Posts`
 
 ```json
 {
@@ -194,7 +194,7 @@ By successfully completing this challenge, you will gain practical experience an
 
 #### Friends
 
-**semanticId**: `urn:tractusx:socialnetwork.friends:1.0.0#Friend`
+**semanticId**: `urn:samm:io.tractusx.socialnetwork_friends:1.0.0#Friend`
 
 ```json
 {
